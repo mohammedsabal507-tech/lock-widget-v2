@@ -4,5 +4,7 @@
     android:minHeight="40dp"
     android:updatePeriodMillis="0"
     android:initialLayout="@layout/lock_widget"
-    android:widgetCategory="home_screen|keyguard"
+    android:previewLayout="@layout/lock_widget"
+    android:description="@string/widget_description"
+    android:widgetCategory="keyguard"
     android:resizeMode="horizontal|vertical" />
